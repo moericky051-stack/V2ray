@@ -1,0 +1,6 @@
+{
+  "name": "V2Ray VPN",
+  "description": "Production-ready V2Ray / Xray / VMess / VLESS / Trojan / Shadowsocks VPN Android app with speed test, subscription sync, and global proxy servers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
